@@ -4,7 +4,7 @@
    Night Beach base with Light Beach accents. The site should feel
    like the ocean at sunset: deep blues, glowing teals, warm coral. */
 
-@theme inline {
+@theme {
   --color-sand: #0F1419;
   --color-sand-light: #1A2030;
   --color-surface: #161D2B;
@@ -29,8 +29,69 @@
   --color-border: #1E2640;
   --color-border-accent: #2D5F5A;
 
+  --color-danger: #F87171;
+
+  /* l8r — lantern palette */
+  --color-l8r-bg: #170910;
+  --color-l8r-deep: #100508;
+  --color-l8r-card: #240D19;
+  --color-l8r-raised: #2E1221;
+  --color-l8r-line: #43203A;
+  --color-l8r-ink: #FFF4F7;
+  --color-l8r-soft: #BCA5AF;
+  --color-l8r-dim: #8A6F7B;
+  --color-l8r-ember: #D63242;
+  --color-l8r-ember-hover: #B82836;
+  --color-l8r-brass: #D8A88E;
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-display-serif), ui-serif, Georgia, serif;
+}
+
+/* Pages under the l8r brand reuse the base tokens (bg-sand, text-ink,
+   text-ocean-bright, ...) — this scope re-points them at the lantern
+   palette so the legal and support pages match the product site. */
+.theme-l8r {
+  --color-sand: #170910;
+  --color-foam: #100508;
+  --color-surface: #240D19;
+  --color-surface-raised: #2E1221;
+  --color-ink: #FFF4F7;
+  --color-ink-soft: #BCA5AF;
+  --color-ink-dim: #8A6F7B;
+  --color-ocean: #D63242;
+  --color-ocean-bright: #E8B79C;
+  --color-border: #43203A;
+  background: #170910;
+  color: #FFF4F7;
+}
+
+html { scroll-behavior: smooth; }
+
+::selection { background: rgba(214, 50, 66, 0.35); color: #fff; }
+
+/* Faint dot grid used behind heroes */
+.dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 75%);
+}
+
+.text-gradient-ocean {
+  background: linear-gradient(100deg, #5EEAD4 0%, #38BDF8 50%, #FFC97A 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 :root {

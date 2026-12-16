@@ -1,15 +1,15 @@
 import { FileText } from "lucide-react";
 
 export const metadata = {
-  title: "Terms of Service — l8r by Wav Labs",
+  title: { absolute: "Terms of Service · l8r by Wav Labs" },
   description:
     "The terms governing use of l8r, a members-only social discovery app for gay men by Wav Labs.",
 };
 
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-sand text-ink">
-      <div className="mx-auto max-w-3xl px-6 py-24">
+    <div className="text-ink">
+      <div className="mx-auto max-w-3xl px-6 pt-16 pb-24">
         <div className="mb-12 flex items-center gap-3">
           <FileText className="h-8 w-8 text-ocean-bright" />
           <h1 className="text-3xl font-bold">Terms of Service</h1>
@@ -159,13 +159,6 @@ export default function TermsPage() {
               .
             </p>
           </section>
-        </div>
-
-        <div className="mt-16 border-t border-border pt-8">
-          <a href="/" className="flex items-center gap-2 text-ocean-bright hover:underline">
-            <img src="/wavlabs-logo.png" alt="" className="h-4 w-4" />
-            Wav Labs
-          </a>
         </div>
       </div>
     </div>

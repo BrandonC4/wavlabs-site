@@ -1,259 +1,393 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Heart, Shield, Zap, ArrowRight } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, Heart, Lock, EyeOff, Mail } from "lucide-react";
 
 const L8R_URL = "https://l8r.wavlabs.dev";
+const FLISTR_URL = "https://flistr.wavlabs.dev";
+const TITLE = "Wav Labs — social apps that put people first";
+const DESCRIPTION =
+  "Wav Labs is an independent studio building consumer social apps — l8r and Flistr — with a simple rule: users first. No ads, no data selling, no engagement tricks.";
 
 export const metadata: Metadata = {
-  title: "Wav Labs — consumer social products that put people first",
-  description:
-    "Wav Labs builds consumer social products — l8r and Flistr — with a simple philosophy: users first. No ads, no data selling, no engagement tricks.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   openGraph: {
-    title: "Wav Labs",
-    description:
-      "Consumer social products that put people first. No ads. No data selling.",
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Wav Labs",
-    images: [
-      {
-        url: "/wavlabs-logo.png",
-        width: 512,
-        height: 512,
-        alt: "Wav Labs",
-      },
-    ],
+    images: [{ url: "/api/og", width: 1200, height: 630, alt: "Wav Labs" }],
   },
   twitter: {
-    card: "summary",
-    title: "Wav Labs",
-    description:
-      "Consumer social products that put people first. No ads. No data selling.",
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ["/api/og"],
   },
 };
+
+const principles = [
+  {
+    icon: Heart,
+    title: "Users first, always",
+    desc: "Every product decision starts with one question: is this good for the person using it? If the answer is no, we don't ship it.",
+  },
+  {
+    icon: Lock,
+    title: "Private by design",
+    desc: "Your data is yours. We don't sell it, we don't mine it, and we don't use it to target ads — because there are no ads.",
+  },
+  {
+    icon: EyeOff,
+    title: "No dark patterns",
+    desc: "No infinite feeds, fake notifications or manufactured urgency. Our apps should earn your time, not trap it.",
+  },
+];
+
+const nevers = [
+  "Sell or rent your personal data",
+  "Show you ads",
+  "Pad our apps with bots or fake profiles",
+  "Design for compulsive scrolling",
+];
+
+const team = [
+  {
+    initials: "BC",
+    name: "Brandon Currie",
+    role: "Co-Founder & CEO",
+    tone: "bg-ocean/15 text-ocean-glow",
+    bio: "Technical founder and primary builder. Self-taught full-stack engineer across frontend, backend, infrastructure and realtime systems. Designed and built l8r and Flistr from the ground up.",
+  },
+  {
+    initials: "JS",
+    name: "Jonathan Snyder",
+    role: "Co-Founder & COO",
+    tone: "bg-coral/15 text-coral",
+    bio: "Operations and user experience lead with a background in sales and customer behavior. Shapes onboarding, accessibility and the real-world usability of everything we ship.",
+  },
+];
+
+function Nav() {
+  return (
+    <nav className="sticky top-0 z-50 w-full border-b border-white/5 bg-sand/75 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
+        <Link href="/" className="flex items-center gap-2.5 text-lg font-semibold tracking-tight text-ink">
+          <Image src="/wavlabs-logo.png" alt="" width={30} height={28} className="h-7 w-auto" />
+          Wav Labs
+        </Link>
+        <div className="flex items-center gap-1 text-sm font-medium text-ink-soft">
+          <a href="#products" className="hidden rounded-full px-3 py-2 transition hover:text-ink sm:block">Products</a>
+          <a href="#principles" className="hidden rounded-full px-3 py-2 transition hover:text-ink sm:block">Principles</a>
+          <a href="#team" className="hidden rounded-full px-3 py-2 transition hover:text-ink sm:block">Team</a>
+          <a
+            href="#contact"
+            className="ml-2 rounded-full bg-ink px-4 py-2 font-semibold text-sand transition hover:bg-white"
+          >
+            Contact
+          </a>
+        </div>
+      </div>
+    </nav>
+  );
+}
 
 export default function Home() {
   return (
     <div className="flex flex-col bg-sand text-ink">
-      {/* ─── Nav ─────────────────────────────────────────────── */}
-      <nav className="fixed top-0 z-50 w-full border-b border-ocean/10 bg-sand/70 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <a href="/" className="flex items-center gap-2 text-xl font-bold text-ocean-glow">
-            <Image
-              src="/wavlabs-logo.png"
-              alt="Wav Labs"
-              width={32}
-              height={32}
-              className="h-8 w-8"
-            />
-            Wav Labs
-          </a>
-          <div className="flex items-center gap-6 text-sm font-medium text-ink-soft">
-            <a href="#products" className="transition hover:text-ocean-glow">Products</a>
-            <a href="#about" className="transition hover:text-ocean-glow">About</a>
-            <a href="/support" className="transition hover:text-ocean-glow">Support</a>
-          </div>
-        </div>
-      </nav>
+      <Nav />
 
       {/* ─── Hero ────────────────────────────────────────────── */}
-      <section className="relative flex min-h-[70vh] items-center justify-center overflow-hidden pt-20">
-        <div className="absolute inset-0 wave-gradient" />
-        <div className="absolute top-1/3 left-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-ocean/15 blur-[140px]" />
-        <div className="relative z-10 flex flex-col items-center px-6 py-24 text-center">
-          <Image
-            src="/wavlabs-logo.png"
-            alt="Wav Labs"
-            width={80}
-            height={80}
-            className="fade-up h-20 w-20"
-          />
-          <h1 className="fade-up-delay-1 mt-8 max-w-4xl text-6xl font-bold tracking-tight text-white sm:text-7xl">
-            Wav Labs
-          </h1>
-          <p className="fade-up-delay-1 mt-6 max-w-xl text-xl text-white/90 sm:text-2xl">
-            Consumer social products that put people first.
-          </p>
-          <p className="fade-up-delay-2 mt-3 max-w-xl text-base text-white/60">
-            No ads. No data selling. No engagement tricks.
-          </p>
+      <section className="relative overflow-hidden">
+        <div className="dot-grid absolute inset-0" />
+        <div className="absolute -top-32 left-[10%] h-[460px] w-[460px] rounded-full bg-ocean/20 blur-[150px]" />
+        <div className="absolute top-20 right-[5%] h-[380px] w-[380px] rounded-full bg-[#2563EB]/15 blur-[150px]" />
+        <div className="relative mx-auto grid max-w-6xl items-center gap-16 px-6 pt-20 pb-24 lg:grid-cols-[1.15fr_1fr] lg:pt-28 lg:pb-32">
+          <div>
+            <p className="fade-up inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-sm text-ink-soft">
+              <span className="h-1.5 w-1.5 rounded-full bg-ocean-bright" />
+              Independent product studio · Las Vegas
+            </p>
+            <h1 className="fade-up-delay-1 mt-7 max-w-[13ch] text-5xl font-semibold leading-[1.04] tracking-tight sm:text-6xl xl:text-7xl">
+              Social apps people can{" "}
+              <span className="text-gradient-ocean">actually trust.</span>
+            </h1>
+            <p className="fade-up-delay-1 mt-7 max-w-xl text-lg leading-relaxed text-ink-soft sm:text-xl">
+              Wav Labs builds consumer social products for real human
+              connection. No ads, no data selling, no engagement tricks —
+              just apps that respect the people who use them.
+            </p>
+            <div className="fade-up-delay-2 mt-10 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#products"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-ocean px-7 py-3.5 font-semibold text-white transition hover:bg-ocean-bright"
+              >
+                See our products <ArrowRight className="h-4 w-4" />
+              </a>
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-7 py-3.5 font-semibold text-ink transition hover:border-white/35"
+              >
+                Get in touch
+              </a>
+            </div>
+          </div>
+
+          {/* Product cards visual */}
+          <div className="fade-up-delay-2 relative mx-auto h-[380px] w-full max-w-[440px]">
+            <a
+              href={L8R_URL}
+              className="absolute left-0 top-0 w-[78%] -rotate-3 rounded-3xl border border-l8r-line bg-gradient-to-br from-l8r-card to-l8r-bg p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition hover:-rotate-1"
+            >
+              <div className="flex items-center justify-between">
+                <img src="/l8r-lantern.png" alt="" className="h-14 w-14 drop-shadow-[0_0_30px_rgba(214,50,66,0.55)]" />
+                <span className="rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-medium text-emerald-300">Live</span>
+              </div>
+              <p className="mt-8 font-serif text-5xl leading-none text-l8r-ink">l8r</p>
+              <p className="mt-2 text-sm text-l8r-brass">meet someone, l8r</p>
+            </a>
+            <a
+              href={FLISTR_URL}
+              className="absolute bottom-0 right-0 w-[78%] rotate-3 rounded-3xl border border-[#2E2E35] bg-gradient-to-br from-[#17171C] to-[#0B0B0E] p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition hover:rotate-1"
+            >
+              <div className="flex items-center justify-between">
+                <Image src="/flistr-logo.png" alt="" width={56} height={56} className="h-14 w-14 rounded-2xl" />
+                <ArrowUpRight className="h-5 w-5 text-[#93939E]" />
+              </div>
+              <p className="mt-8 text-5xl font-semibold leading-none tracking-tight text-[#E1E1E3]">Flistr</p>
+              <p className="mt-2 text-sm text-[#C084FC]">map-first social discovery</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Stats strip ─────────────────────────────────────── */}
+      <section className="border-y border-white/5 bg-foam">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 divide-white/5 px-6 md:grid-cols-4 md:divide-x">
+          {[
+            { k: "2", v: "social products" },
+            { k: "iOS + Android", v: "native apps" },
+            { k: "0", v: "ads, anywhere" },
+            { k: "0", v: "bytes of data sold" },
+          ].map((s) => (
+            <div key={s.v} className="py-8 text-center md:py-10">
+              <p className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">{s.k}</p>
+              <p className="mt-1 text-sm text-ink-soft">{s.v}</p>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* ─── Products ────────────────────────────────────────── */}
-      <section id="products" className="scroll-mt-24 beach-gradient py-24">
+      <section id="products" className="scroll-mt-20 py-28">
         <div className="mx-auto max-w-6xl px-6">
-          <h2 className="mb-12 text-center text-3xl font-bold tracking-tight text-ink">
-            What we&apos;re building
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-ocean-bright">Products</p>
+          <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight sm:text-5xl">
+            What we&apos;re building.
           </h2>
 
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="mt-14 space-y-6">
             {/* l8r */}
             <a
               href={L8R_URL}
-              className="group rounded-3xl border border-[#43203A] bg-[#240D19] p-10 transition hover:border-[#D8A88E]/40"
+              className="group relative grid overflow-hidden rounded-[2rem] border border-l8r-line bg-l8r-bg md:grid-cols-[1.2fr_1fr]"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/l8r-lantern.png"
-                alt="l8r"
-                className="h-16 w-16 drop-shadow-[0_0_30px_rgba(214,50,66,0.5)]"
-              />
-              <h3 className="mt-6 font-serif text-4xl font-bold text-[#FFF4F7]">l8r</h3>
-              <p className="mt-2 font-medium text-[#D8A88E]">meet someone, l8r</p>
-              <p className="mt-4 text-[#BCA5AF]">
-                A new kind of social discovery — real people, real nearby. No
-                feeds, no noise. Early access rolling out city by city on iOS
-                and Android.
-              </p>
-              <span className="mt-6 inline-flex items-center gap-2 font-semibold text-[#D63242] transition group-hover:gap-3">
-                Visit l8r.wavlabs.dev
-                <ArrowRight className="h-4 w-4" />
-              </span>
+              <div className="relative z-10 p-8 sm:p-12">
+                <div className="flex items-center gap-3">
+                  <img src="/l8r-lantern.png" alt="" className="h-12 w-12" />
+                  <span className="rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-medium text-emerald-300">
+                    Available on iOS &amp; Android
+                  </span>
+                </div>
+                <h3 className="mt-8 font-serif text-6xl leading-none text-l8r-ink">l8r</h3>
+                <p className="mt-3 text-lg text-l8r-brass">meet someone, l8r.</p>
+                <p className="mt-5 max-w-md leading-relaxed text-l8r-soft">
+                  The private, members-only way for gay men to meet who&apos;s
+                  nearby. Photo verification, discreet mode and a grid of real
+                  people — with no ads and no data selling.
+                </p>
+                <span className="mt-8 inline-flex items-center gap-2 font-semibold text-l8r-ink transition group-hover:gap-3">
+                  Visit l8r.wavlabs.dev <ArrowRight className="h-4 w-4 text-l8r-ember" />
+                </span>
+              </div>
+              <div className="relative hidden min-h-[360px] md:block">
+                <div className="absolute right-1/2 top-1/2 h-72 w-72 translate-x-1/2 -translate-y-1/2 rounded-full bg-l8r-ember/25 blur-[90px]" />
+                <div className="absolute left-1/2 top-12 w-[210px] -translate-x-1/2 rotate-6 rounded-[36px] border border-white/10 bg-black p-2 shadow-2xl transition duration-500 group-hover:rotate-3 group-hover:-translate-y-2">
+                  <div className="relative aspect-[920/2000] overflow-hidden rounded-[30px]">
+                    <Image
+                      src="/screenshots/l8r-nearby.webp"
+                      alt="l8r app screenshot"
+                      fill
+                      sizes="210px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </div>
+              </div>
             </a>
 
             {/* Flistr */}
             <a
-              href="https://flistr.com"
-              className="group rounded-3xl border border-[#27272A] bg-[#0F0F12] p-10 transition hover:border-[#A855F7]/40"
+              href={FLISTR_URL}
+              className="group relative block overflow-hidden rounded-[2rem] border border-[#2E2E35] bg-gradient-to-br from-[#16161B] to-[#0B0B0E] p-8 sm:p-12"
             >
-              <Image
-                src="/flistr-logo.png"
-                alt="Flistr"
-                width={64}
-                height={64}
-                className="h-16 w-16 rounded-xl"
-              />
-              <h3 className="mt-6 text-4xl font-bold tracking-tight text-[#E1E1E3]">
-                Flistr
-              </h3>
-              <p className="mt-2 font-medium text-[#C084FC]">
-                Map-first social discovery
-              </p>
-              <p className="mt-4 text-[#93939E]">
-                See real people in real places with authentic, presence-based
-                connection. Building city-by-city density with a user-first
-                philosophy.
-              </p>
-              <span className="mt-6 inline-flex items-center gap-2 font-semibold text-[#A855F7] transition group-hover:gap-3">
-                Visit flistr.com
-                <ArrowRight className="h-4 w-4" />
-              </span>
+              <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#A855F7]/15 blur-[100px]" />
+              <div className="relative grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-end">
+                <div>
+                  <Image src="/flistr-logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
+                  <h3 className="mt-8 text-5xl font-semibold tracking-tight text-[#E1E1E3]">Flistr</h3>
+                  <p className="mt-3 text-lg text-[#C084FC]">Map-first social discovery.</p>
+                  <p className="mt-5 max-w-md leading-relaxed text-[#93939E]">
+                    See real people in real places. Authentic, presence-based
+                    connection, built city by city with the same user-first
+                    philosophy.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-2 font-semibold text-[#E1E1E3] transition group-hover:gap-3 md:justify-self-end">
+                  Visit flistr.wavlabs.dev <ArrowUpRight className="h-4 w-4 text-[#A855F7]" />
+                </span>
+              </div>
             </a>
           </div>
         </div>
       </section>
 
-      {/* ─── About ───────────────────────────────────────────── */}
-      <section id="about" className="scroll-mt-24 py-32">
+      {/* ─── Principles ──────────────────────────────────────── */}
+      <section id="principles" className="scroll-mt-20 border-t border-white/5 bg-foam py-28">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="text-center">
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-ocean/10 px-4 py-1.5 text-sm font-medium text-ocean-glow">
-              <Heart className="h-4 w-4" />
-              Our Mission
+          <div className="grid gap-16 lg:grid-cols-[1fr_1.3fr]">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-ocean-bright">Principles</p>
+              <h2 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">
+                Built for people who deserve better.
+              </h2>
+              <p className="mt-6 text-lg leading-relaxed text-ink-soft">
+                Most social apps are built to harvest attention and data. We
+                think there&apos;s a better business in building something
+                people genuinely like using.
+              </p>
+              <div className="mt-10 rounded-2xl border border-white/5 bg-surface/60 p-6">
+                <p className="text-sm font-semibold text-ink">We will never:</p>
+                <ul className="mt-4 space-y-3">
+                  {nevers.map((n) => (
+                    <li key={n} className="flex items-center gap-3 text-ink-soft">
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-coral/15 text-xs font-bold text-coral">
+                        ✕
+                      </span>
+                      {n}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-            <h2 className="text-5xl font-bold tracking-tight text-ink">
-              Built by people who care, for people who deserve better.
+            <div className="space-y-4">
+              {principles.map((p, i) => (
+                <div
+                  key={p.title}
+                  className="flex gap-6 rounded-2xl border border-white/5 bg-surface/40 p-7 transition hover:border-ocean/30"
+                >
+                  <span className="font-mono text-sm text-ink-dim">0{i + 1}</span>
+                  <div>
+                    <div className="flex items-center gap-3">
+                      <p.icon className="h-5 w-5 text-ocean-bright" />
+                      <h3 className="text-xl font-semibold">{p.title}</h3>
+                    </div>
+                    <p className="mt-3 leading-relaxed text-ink-soft">{p.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Team ────────────────────────────────────────────── */}
+      <section id="team" className="scroll-mt-20 py-28">
+        <div className="mx-auto max-w-6xl px-6">
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-ocean-bright">Team</p>
+          <h2 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight sm:text-5xl">
+            Small team. Direct line.
+          </h2>
+          <p className="mt-6 max-w-2xl text-lg text-ink-soft">
+            No layers of management between you and the people building the
+            product. When you write in, the people building it read it.
+          </p>
+          <div className="mt-14 grid gap-6 md:grid-cols-2">
+            {team.map((m) => (
+              <div key={m.name} className="rounded-3xl border border-white/5 bg-surface/50 p-8">
+                <div className="flex items-center gap-4">
+                  <div className={`flex h-14 w-14 items-center justify-center rounded-2xl text-lg font-semibold ${m.tone}`}>
+                    {m.initials}
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-semibold">{m.name}</h3>
+                    <p className="text-sm text-ink-soft">{m.role}</p>
+                  </div>
+                </div>
+                <p className="mt-6 leading-relaxed text-ink-soft">{m.bio}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Contact CTA ─────────────────────────────────────── */}
+      <section id="contact" className="scroll-mt-20 px-6 pb-28">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] border border-ocean/20 px-6 py-20 text-center sm:px-16">
+          <div className="wave-gradient absolute inset-0 opacity-60" />
+          <div className="absolute inset-0 bg-sand/40" />
+          <div className="relative">
+            <h2 className="mx-auto max-w-2xl text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+              Let&apos;s talk.
             </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-lg text-ink-soft">
-              Wav Labs builds consumer social products with a simple philosophy:
-              users first. No ads, no data selling, no engagement tricks. Just
-              authentic, accessible tools for real human connection.
+            <p className="mx-auto mt-5 max-w-lg text-lg text-white/80">
+              Press, partnerships, feedback or support — we read every
+              message and reply within 48 hours.
             </p>
-          </div>
-
-          <div className="mt-16 grid gap-8 md:grid-cols-3">
-            <div className="glass rounded-2xl p-8 text-center transition hover:border-coral/40">
-              <Heart className="mx-auto h-10 w-10 text-coral" />
-              <h3 className="mt-4 text-xl font-bold text-ink">User-First</h3>
-              <p className="mt-2 text-ink-soft">
-                Every decision starts with what&apos;s best for the user. No
-                corporate greed, no price gouging, no hidden agendas.
-              </p>
-            </div>
-            <div className="glass rounded-2xl p-8 text-center transition hover:border-ocean/40">
-              <Shield className="mx-auto h-10 w-10 text-ocean-glow" />
-              <h3 className="mt-4 text-xl font-bold text-ink">Privacy by Design</h3>
-              <p className="mt-2 text-ink-soft">
-                Your data is yours. We don&apos;t sell it, we don&apos;t mine it,
-                we don&apos;t use it to serve ads. Period.
-              </p>
-            </div>
-            <div className="glass rounded-2xl p-8 text-center transition hover:border-sunset/40">
-              <Zap className="mx-auto h-10 w-10 text-sunset" />
-              <h3 className="mt-4 text-xl font-bold text-ink">Built Fast</h3>
-              <p className="mt-2 text-ink-soft">
-                Lean team, modern stack, rapid iteration. We ship quickly and
-                listen to feedback. No bureaucracy, no legacy bloat.
-              </p>
-            </div>
-          </div>
-
-          {/* Founders */}
-          <div className="mt-20">
-            <h3 className="text-center text-2xl font-bold text-ink">The Team</h3>
-            <div className="mt-10 grid gap-8 md:grid-cols-2">
-              <div className="glass rounded-2xl p-8">
-                <div className="flex items-center gap-4">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-ocean/15 text-xl font-bold text-ocean-glow">
-                    BC
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-bold text-ink">Brandon Currie</h4>
-                    <p className="text-sm text-ink-soft">Co-Founder & CEO</p>
-                  </div>
-                </div>
-                <p className="mt-4 text-ink-soft">
-                  Technical founder and primary builder. Self-taught full-stack
-                  developer with experience across frontend, backend,
-                  infrastructure, and realtime systems. Designed and built both
-                  Flistr and l8r from the ground up.
-                </p>
-              </div>
-              <div className="glass rounded-2xl p-8">
-                <div className="flex items-center gap-4">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-coral/15 text-xl font-bold text-coral">
-                    JS
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-bold text-ink">Jonathan Snyder</h4>
-                    <p className="text-sm text-ink-soft">Co-Founder & COO</p>
-                  </div>
-                </div>
-                <p className="mt-4 text-ink-soft">
-                  Operational and user experience lead. Background in business
-                  sales and customer behavior. Shapes product accessibility,
-                  onboarding flows, and real-world usability to ensure products
-                  work for actual people.
-                </p>
-              </div>
-            </div>
+            <a
+              href="mailto:support@wavlabs.dev"
+              className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-semibold text-sand transition hover:scale-[1.03]"
+            >
+              <Mail className="h-4 w-4" /> support@wavlabs.dev
+            </a>
           </div>
         </div>
       </section>
 
       {/* ─── Footer ──────────────────────────────────────────── */}
-      <footer className="border-t border-border bg-foam py-12">
-        <div className="mx-auto max-w-6xl px-6">
-          <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
-            <div className="flex items-center gap-2 text-lg font-bold text-ocean-glow">
-              <Image
-                src="/wavlabs-logo.png"
-                alt="Wav Labs"
-                width={24}
-                height={24}
-                className="h-6 w-6"
-              />
-              Wav Labs
+      <footer className="border-t border-white/5 bg-foam">
+        <div className="mx-auto max-w-6xl px-6 py-16">
+          <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+            <div>
+              <Link href="/" className="flex items-center gap-2.5 text-lg font-semibold text-ink">
+                <Image src="/wavlabs-logo.png" alt="" width={28} height={26} className="h-6 w-auto" />
+                Wav Labs
+              </Link>
+              <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-soft">
+                Consumer social products that put people first. Built with
+                care in Las Vegas.
+              </p>
             </div>
-            <div className="flex gap-6 text-sm text-ink-soft">
-              <a href={L8R_URL} className="transition hover:text-ocean-glow">l8r</a>
-              <a href="https://flistr.com" className="transition hover:text-ocean-glow">Flistr</a>
-              <a href="#about" className="transition hover:text-ocean-glow">About</a>
-              <a href="/support" className="transition hover:text-ocean-glow">Support</a>
-            </div>
+            {[
+              { t: "Products", l: [["l8r", L8R_URL], ["Flistr", FLISTR_URL]] },
+              { t: "Company", l: [["Principles", "#principles"], ["Team", "#team"], ["Contact", "#contact"]] },
+              { t: "Legal", l: [["Privacy", "/privacy"], ["Terms", "/terms"], ["Support", "/support"]] },
+            ].map((c) => (
+              <div key={c.t}>
+                <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-dim">{c.t}</h3>
+                <ul className="mt-4 space-y-2.5 text-sm">
+                  {c.l.map(([label, href]) => (
+                    <li key={label}>
+                      <a href={href} className="text-ink-soft transition hover:text-ink">{label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
-          <div className="mt-8 border-t border-border pt-8 text-center text-sm text-ink-soft">
-            <p>&copy; 2026 Wav Labs. All rights reserved.</p>
-            <p className="mt-2">Built with care in Las Vegas.</p>
+          <div className="mt-14 border-t border-white/5 pt-8 text-sm text-ink-dim">
+            &copy; {new Date().getFullYear()} Wav Labs. All rights reserved.
           </div>
         </div>
       </footer>

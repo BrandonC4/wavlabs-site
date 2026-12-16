@@ -1,15 +1,15 @@
 import { LifeBuoy, Mail, Bug, MessageCircle, BookOpen } from "lucide-react";
 
 export const metadata = {
-  title: "Support — l8r by Wav Labs",
+  title: { absolute: "Support · l8r by Wav Labs" },
   description:
     "Get help with l8r. Contact us, report bugs, and find answers to common questions.",
 };
 
 export default function SupportPage() {
   return (
-    <div className="min-h-screen bg-sand text-ink">
-      <div className="mx-auto max-w-3xl px-6 py-24">
+    <div className="text-ink">
+      <div className="mx-auto max-w-3xl px-6 pt-16 pb-24">
         <div className="mb-12 flex items-center gap-3">
           <LifeBuoy className="h-8 w-8 text-ocean-bright" />
           <h1 className="text-3xl font-bold">Support</h1>
@@ -24,7 +24,7 @@ export default function SupportPage() {
         <div className="mb-16 grid gap-6 sm:grid-cols-2">
           <a
             href="mailto:support@wavlabs.dev"
-            className="group rounded-2xl border border-ocean/10 bg-white/50 p-6 transition hover:border-ocean/30 hover:shadow-lg"
+            className="group rounded-2xl border border-ocean/10 bg-surface p-6 transition hover:border-ocean/30 hover:shadow-lg"
           >
             <Mail className="mb-4 h-7 w-7 text-ocean-bright" />
             <h2 className="mb-1 text-lg font-semibold">Email Us</h2>
@@ -34,7 +34,7 @@ export default function SupportPage() {
 
           <a
             href="mailto:bugs@wavlabs.dev"
-            className="group rounded-2xl border border-ocean/10 bg-white/50 p-6 transition hover:border-ocean/30 hover:shadow-lg"
+            className="group rounded-2xl border border-ocean/10 bg-surface p-6 transition hover:border-ocean/30 hover:shadow-lg"
           >
             <Bug className="mb-4 h-7 w-7 text-ocean-bright" />
             <h2 className="mb-1 text-lg font-semibold">Report a Bug</h2>
@@ -165,13 +165,6 @@ export default function SupportPage() {
             className="inline-block rounded-full bg-ocean px-6 py-3 font-medium text-white transition hover:bg-ocean-bright"
           >
             Contact Support
-          </a>
-        </div>
-
-        <div className="mt-16 border-t border-border pt-8">
-          <a href="/" className="flex items-center gap-2 text-ocean-bright hover:underline">
-            <img src="/wavlabs-logo.png" alt="" className="h-4 w-4" />
-            Wav Labs
           </a>
         </div>
       </div>

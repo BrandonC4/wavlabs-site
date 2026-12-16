@@ -1,15 +1,15 @@
 import { Shield, AlertTriangle, Mail, Ban, Flag } from "lucide-react";
 
 export const metadata = {
-  title: "Child Safety Standards — l8r by Wav Labs",
+  title: { absolute: "Child Safety Standards · l8r by Wav Labs" },
   description:
     "l8r's safety standards against child sexual abuse and exploitation (CSAE). l8r is strictly 18+.",
 };
 
 export default function ChildSafetyPage() {
   return (
-    <div className="min-h-screen bg-sand text-ink">
-      <div className="mx-auto max-w-3xl px-6 py-24">
+    <div className="text-ink">
+      <div className="mx-auto max-w-3xl px-6 pt-16 pb-24">
         <div className="mb-12 flex items-center gap-3">
           <Shield className="h-8 w-8 text-ocean-bright" />
           <h1 className="text-3xl font-bold">Child Safety Standards</h1>
@@ -65,7 +65,7 @@ export default function ChildSafetyPage() {
           <section>
             <h2 className="mb-3 text-xl font-semibold text-ink">In-App Reporting</h2>
             <div className="space-y-3">
-              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-white/50 p-4">
+              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-surface p-4">
                 <Flag className="mt-0.5 h-5 w-5 shrink-0 text-ocean-bright" />
                 <div>
                   <p className="font-medium text-ink">Report Profiles</p>
@@ -75,7 +75,7 @@ export default function ChildSafetyPage() {
                   </p>
                 </div>
               </div>
-              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-white/50 p-4">
+              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-surface p-4">
                 <Flag className="mt-0.5 h-5 w-5 shrink-0 text-ocean-bright" />
                 <div>
                   <p className="font-medium text-ink">Report Messages &amp; Media</p>
@@ -85,7 +85,7 @@ export default function ChildSafetyPage() {
                   </p>
                 </div>
               </div>
-              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-white/50 p-4">
+              <div className="flex items-start gap-3 rounded-xl border border-ocean/10 bg-surface p-4">
                 <Ban className="mt-0.5 h-5 w-5 shrink-0 text-ocean-bright" />
                 <div>
                   <p className="font-medium text-ink">Block Users</p>
@@ -133,7 +133,7 @@ export default function ChildSafetyPage() {
               For child safety concerns, reports, or questions about our safety
               practices, contact our designated safety contact:
             </p>
-            <div className="rounded-xl border border-ocean/10 bg-white/50 p-4">
+            <div className="rounded-xl border border-ocean/10 bg-surface p-4">
               <div className="flex items-center gap-2">
                 <Mail className="h-5 w-5 text-ocean-bright" />
                 <a href="mailto:support@wavlabs.dev" className="font-medium text-ocean-bright">
@@ -157,13 +157,6 @@ export default function ChildSafetyPage() {
               </p>
             </div>
           </section>
-        </div>
-
-        <div className="mt-16 border-t border-border pt-8">
-          <a href="/" className="flex items-center gap-2 text-ocean-bright hover:underline">
-            <img src="/wavlabs-logo.png" alt="" className="h-4 w-4" />
-            Wav Labs
-          </a>
         </div>
       </div>
     </div>

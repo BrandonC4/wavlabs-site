@@ -1,15 +1,15 @@
 import { HeartHandshake } from "lucide-react";
 
 export const metadata = {
-  title: "Community Guidelines — l8r by Wav Labs",
+  title: { absolute: "Community Guidelines · l8r by Wav Labs" },
   description:
     "The rules that keep l8r a community worth being part of: consent, honesty, safety, and zero tolerance for hate.",
 };
 
 export default function GuidelinesPage() {
   return (
-    <div className="min-h-screen bg-sand text-ink">
-      <div className="mx-auto max-w-3xl px-6 py-24">
+    <div className="text-ink">
+      <div className="mx-auto max-w-3xl px-6 pt-16 pb-24">
         <div className="mb-12 flex items-center gap-3">
           <HeartHandshake className="h-8 w-8 text-ocean-bright" />
           <h1 className="text-3xl font-bold">Community Guidelines</h1>
@@ -112,13 +112,6 @@ export default function GuidelinesPage() {
               .
             </p>
           </section>
-        </div>
-
-        <div className="mt-16 border-t border-border pt-8">
-          <a href="/" className="flex items-center gap-2 text-ocean-bright hover:underline">
-            <img src="/wavlabs-logo.png" alt="" className="h-4 w-4" />
-            Wav Labs
-          </a>
         </div>
       </div>
     </div>

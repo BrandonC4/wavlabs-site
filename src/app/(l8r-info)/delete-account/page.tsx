@@ -1,14 +1,14 @@
 import { Trash2, Mail, Shield } from "lucide-react";
 
 export const metadata = {
-  title: "Delete Your Account — l8r by Wav Labs",
+  title: { absolute: "Delete Your Account · l8r by Wav Labs" },
   description:
     "Request deletion of your l8r account and all associated data.",
 };
 
 export default function DeleteAccountPage() {
   return (
-    <div className="min-h-screen bg-sand text-ink">
+    <div className="text-ink">
       <div className="mx-auto max-w-2xl px-6 py-24">
         <div className="mb-12 flex items-center gap-3">
           <Trash2 className="h-8 w-8 text-ocean-bright" />
@@ -24,7 +24,7 @@ export default function DeleteAccountPage() {
           </p>
 
           {/* In-app */}
-          <div className="rounded-2xl border border-ocean/10 bg-white/50 p-6">
+          <div className="rounded-2xl border border-ocean/10 bg-surface p-6">
             <div className="mb-3 flex items-center gap-2">
               <Shield className="h-5 w-5 text-ocean-bright" />
               <h2 className="text-lg font-semibold text-ink">Option 1: In the App</h2>
@@ -44,7 +44,7 @@ export default function DeleteAccountPage() {
           </div>
 
           {/* Email request */}
-          <div className="rounded-2xl border border-ocean/10 bg-white/50 p-6">
+          <div className="rounded-2xl border border-ocean/10 bg-surface p-6">
             <div className="mb-3 flex items-center gap-2">
               <Mail className="h-5 w-5 text-ocean-bright" />
               <h2 className="text-lg font-semibold text-ink">Option 2: By Email</h2>
@@ -63,6 +63,48 @@ export default function DeleteAccountPage() {
               Include the email address associated with your account. We will process
               your request within 48 hours and confirm once your data has been
               permanently deleted.
+            </p>
+          </div>
+
+          {/* Partial deletion */}
+          <div>
+            <h2 className="mb-3 text-xl font-semibold text-ink">
+              Delete Specific Data (Without Deleting Your Account)
+            </h2>
+            <p className="mb-4 text-sm">
+              You don&apos;t need to delete your account to remove specific data:
+            </p>
+            <ul className="space-y-2 text-sm">
+              <li className="flex items-start gap-2">
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-ocean-bright" />
+                <strong className="text-ink">Photos:</strong>&nbsp;Settings → Manage
+                Photos → tap a photo to remove it
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-ocean-bright" />
+                <strong className="text-ink">Messages:</strong>&nbsp;burn individual
+                messages or clear a whole conversation in chat
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-ocean-bright" />
+                <strong className="text-ink">Location:</strong>&nbsp;You tab →
+                &ldquo;Location visibility&rdquo; toggle, or revoke the OS permission
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-ocean-bright" />
+                <strong className="text-ink">Profile fields:</strong>&nbsp;Settings →
+                Edit Profile — any field can be changed or cleared
+              </li>
+            </ul>
+            <p className="mt-3 text-sm">
+              To request deletion of other specific data, email{" "}
+              <a
+                href="mailto:support@wavlabs.dev?subject=l8r%20Data%20Deletion%20Request"
+                className="text-ocean-bright underline"
+              >
+                support@wavlabs.dev
+              </a>{" "}
+              with the email on your account and what you&apos;d like removed.
             </p>
           </div>
 
@@ -112,13 +154,6 @@ export default function DeleteAccountPage() {
               .
             </p>
           </div>
-        </div>
-
-        <div className="mt-16 border-t border-border pt-8">
-          <a href="/" className="flex items-center gap-2 text-ocean-bright hover:underline">
-            <img src="/wavlabs-logo.png" alt="" className="h-4 w-4" />
-            Wav Labs
-          </a>
         </div>
       </div>
     </div>

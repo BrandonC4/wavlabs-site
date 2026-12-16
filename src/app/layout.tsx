@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -10,6 +10,13 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const displaySerif = Instrument_Serif({
+  variable: "--font-display-serif",
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
 });
 
 const SITE_URL = "https://wavlabs.dev";
@@ -56,21 +63,14 @@ export const metadata: Metadata = {
     title: "Wav Labs — consumer social products",
     description:
       "Consumer social products that put people first — l8r and Flistr. No ads, no data selling, no engagement tricks.",
-    images: [
-      {
-        url: "/wavlabs-logo.png",
-        width: 512,
-        height: 512,
-        alt: "Wav Labs",
-      },
-    ],
+    images: [{ url: "/api/og", width: 1200, height: 630, alt: "Wav Labs" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Wav Labs — consumer social products",
     description:
       "Consumer social products that put people first — l8r and Flistr.",
-    images: ["/wavlabs-logo.png"],
+    images: ["/api/og"],
     creator: "@wavlabs",
   },
   robots: {
@@ -98,7 +98,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${displaySerif.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -111,7 +111,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               applicationCategory: "SocialApplication",
               operatingSystem: "iOS, Android",
               description:
-                "A new kind of social discovery — real people, real nearby. No feeds, no noise, no data selling.",
+                "The private, members-only way for gay men to meet who's nearby. No ads, no data selling.",
               url: `${SITE_URL}/l8r`,
               offers: {
                 "@type": "Offer",
