@@ -1,0 +1,107 @@
+# rel8 Terms of Use
+
+> **DRAFT — not legal advice. Must be reviewed by a lawyer before publishing.**
+
+Effective: [EFFECTIVE DATE]
+
+These terms are an agreement between you and [LEGAL ENTITY] ("we", "us"),
+[ADDRESS], for your use of the rel8 app. By creating an account you agree
+to them, to our Privacy Policy and to our Community Guidelines.
+
+## 1. Who can use rel8
+
+You must be at least 18, legally able to agree to these terms, and not
+barred from using rel8 by law or by a previous ban. One account per
+person. You are responsible for keeping your login secure and for what
+happens on your account.
+
+## 2. Your content
+
+You keep ownership of what you post: photos, profile details and
+messages. You give us a worldwide, non-exclusive, royalty-free licence to
+host, store, display and transmit it only as needed to run rel8 and keep
+it safe. The licence ends when you delete the content or your account,
+except where we must keep it for legal or safety reasons, as described in
+the Privacy Policy.
+
+You promise that you have the right to post your content, that photos of
+you are of you, and that nothing you post breaks the law or our Community
+Guidelines.
+
+## 3. Your conduct
+
+Follow the Community Guidelines. In particular, do not: harass, threaten
+or exploit anyone; post or request content involving minors; post nudity
+in public profile photos; impersonate someone; share someone's private
+information or images without consent; spam, solicit money, or advertise;
+use rel8 for commercial sex or trafficking; scrape, reverse engineer or
+disrupt the service; or create accounts by automated means.
+
+## 4. Safety and moderation
+
+We review photos (profile photos are also screened automatically before
+they appear) and reports, and may remove content, limit features, or
+suspend or close accounts that break these terms or put others at risk,
+with or without notice. Report anyone who makes you feel unsafe using
+Report on their profile or in the chat; contact [SAFETY EMAIL] for urgent
+concerns. **We do not run criminal background checks on members.**
+Verification confirms a member matches their photos, nothing more. Meet
+in public, tell a friend where you're going, and read our Safety tips
+(Profile → Safety tips).
+
+Together activities and chat signals (typing indicators, read receipts)
+are optional. Answers you give in Together are shown to the other person
+in that chat once you have both answered; do not share anything there
+you would not send in a message.
+
+## 5. rel8+ subscription
+
+rel8+ is an optional monthly subscription bought through the Apple App
+Store or Google Play. The price is shown before you buy.
+
+- Payment is charged to your app store account when you confirm.
+- **It renews automatically** each month at the same price unless you
+  cancel at least 24 hours before the end of the current period.
+- Manage or cancel in your app store account settings. Deleting the app
+  or your rel8 account does not cancel the subscription.
+- Refunds are handled by Apple or Google under their policies.
+- We may change rel8+ features or price; price changes follow the app
+  store's notice rules.
+
+## 6. The service
+
+rel8 is provided "as is". We work to keep it available and safe but
+cannot promise it will be uninterrupted or error-free, that you will meet
+anyone, or how members will behave. Distances are approximate by design.
+We may change or discontinue features.
+
+## 7. Liability
+
+To the extent the law allows, we are not liable for indirect, incidental
+or consequential losses, or for the conduct of any member on or off rel8.
+Our total liability to you is limited to the greater of the amount you
+paid us in the 12 months before the claim or [AMOUNT]. Nothing in these
+terms limits liability that cannot be limited by law, or your rights as a
+consumer.
+
+## 8. Ending your account
+
+You can delete your account at any time in the app (Profile → Account →
+Delete account). We may close accounts as described in section 4.
+Sections 2 (as to retained content), 7, 9 and 10 survive.
+
+## 9. Disputes
+
+These terms are governed by [GOVERNING LAW]. Disputes go to the courts of
+[VENUE], unless the law where you live gives you the right to bring them
+locally. [Lawyer: decide on arbitration/class-action waiver for US users.]
+
+## 10. Changes and contact
+
+We may update these terms; we'll tell you in the app before significant
+changes take effect, and continuing to use rel8 means you accept them.
+
+Apple is not a party to these terms and has no obligation to support the
+app; the App Store's standard licence terms also apply to iOS users.
+
+[LEGAL ENTITY], [ADDRESS] — [CONTACT EMAIL]

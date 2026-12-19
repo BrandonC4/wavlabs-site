@@ -53,5 +53,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.3,
     },
+    ...["", "/privacy", "/terms", "/guidelines", "/child-safety", "/delete-account", "/support"].map((p) => ({
+      url: `https://rel8.wavlabs.dev${p}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: p === "" ? 0.8 : 0.4,
+    })),
   ];
 }

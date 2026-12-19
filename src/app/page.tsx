@@ -2,13 +2,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Heart, Lock, EyeOff, Mail } from "lucide-react";
+import { ArrowRight, Heart, Lock, EyeOff, Mail } from "lucide-react";
 
 const L8R_URL = "https://l8r.wavlabs.dev";
-const FLISTR_URL = "https://flistr.wavlabs.dev";
+const REL8_URL = "https://rel8.wavlabs.dev";
 const TITLE = "Wav Labs — social apps that put people first";
 const DESCRIPTION =
-  "Wav Labs is an independent studio building consumer social apps — l8r and Flistr — with a simple rule: users first. No ads, no data selling, no engagement tricks.";
+  "Wav Labs is an independent studio building consumer social apps — l8r and rel8 — with a simple rule: users first. No ads, no data selling, no engagement tricks.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -148,15 +148,18 @@ export default function Home() {
               <p className="mt-2 text-sm text-l8r-brass">meet someone, l8r</p>
             </a>
             <a
-              href={FLISTR_URL}
-              className="absolute bottom-0 right-0 w-[78%] rotate-3 rounded-3xl border border-[#2E2E35] bg-gradient-to-br from-[#17171C] to-[#0B0B0E] p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition hover:rotate-1"
+              href={REL8_URL}
+              className="absolute bottom-0 right-0 w-[78%] rotate-3 rounded-3xl border border-r8-line bg-gradient-to-br from-r8-card to-r8-bg p-7 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] transition hover:rotate-1"
             >
               <div className="flex items-center justify-between">
-                <Image src="/flistr-logo.png" alt="" width={56} height={56} className="h-14 w-14 rounded-2xl" />
-                <ArrowUpRight className="h-5 w-5 text-[#93939E]" />
+                <Image src="/rel8-icon.png" alt="" width={56} height={56} className="h-14 w-14 rounded-2xl" />
+                <span className="rounded-full bg-r8-coral/10 px-2.5 py-1 text-xs font-medium text-r8-coral">Coming soon</span>
               </div>
-              <p className="mt-8 text-5xl font-semibold leading-none tracking-tight text-[#E1E1E3]">Flistr</p>
-              <p className="mt-2 text-sm text-[#C084FC]">map-first social discovery</p>
+              <p className="mt-8 text-5xl font-extrabold leading-none tracking-tight">
+                <span className="text-r8-champagne">rel</span>
+                <span className="text-r8-coral">8</span>
+              </p>
+              <p className="mt-2 text-sm text-r8-champagne">connection without limits</p>
             </a>
           </div>
         </div>
@@ -227,27 +230,51 @@ export default function Home() {
               </div>
             </a>
 
-            {/* Flistr */}
+            {/* rel8 */}
             <a
-              href={FLISTR_URL}
-              className="group relative block overflow-hidden rounded-[2rem] border border-[#2E2E35] bg-gradient-to-br from-[#16161B] to-[#0B0B0E] p-8 sm:p-12"
+              href={REL8_URL}
+              className="group relative block overflow-hidden rounded-[2rem] border border-r8-line bg-gradient-to-br from-r8-card to-r8-bg p-8 sm:p-12"
             >
-              <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-[#A855F7]/15 blur-[100px]" />
+              <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-r8-coral/15 blur-[100px]" />
               <div className="relative grid gap-8 md:grid-cols-[1.2fr_1fr] md:items-end">
                 <div>
-                  <Image src="/flistr-logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
-                  <h3 className="mt-8 text-5xl font-semibold tracking-tight text-[#E1E1E3]">Flistr</h3>
-                  <p className="mt-3 text-lg text-[#C084FC]">Map-first social discovery.</p>
-                  <p className="mt-5 max-w-md leading-relaxed text-[#93939E]">
-                    See real people in real places. Authentic, presence-based
-                    connection, built city by city with the same user-first
-                    philosophy.
+                  <div className="flex items-center gap-3">
+                    <Image src="/rel8-icon.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
+                    <span className="rounded-full bg-r8-coral/10 px-2.5 py-1 text-xs font-medium text-r8-coral">
+                      Coming soon to iOS &amp; Android
+                    </span>
+                  </div>
+                  <h3 className="mt-8 text-6xl font-extrabold leading-none tracking-tight">
+                    <span className="text-r8-champagne">rel</span>
+                    <span className="text-r8-coral">8</span>
+                  </h3>
+                  <p className="mt-3 text-lg text-r8-champagne">Connection without limits.</p>
+                  <p className="mt-5 max-w-md leading-relaxed text-r8-soft">
+                    A proximity-first, inclusive app for meeting people nearby. No swiping, no matching
+                    games, and consent controls that belong to the person receiving the message.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-2 font-semibold text-[#E1E1E3] transition group-hover:gap-3 md:justify-self-end">
-                  Visit flistr.wavlabs.dev <ArrowUpRight className="h-4 w-4 text-[#A855F7]" />
+                <span className="inline-flex items-center gap-2 font-semibold text-r8-ink transition group-hover:gap-3 md:justify-self-end">
+                  Visit rel8.wavlabs.dev <ArrowRight className="h-4 w-4 text-r8-coral" />
                 </span>
               </div>
+            </a>
+
+            {/* Flistr: closing, replaced by rel8 */}
+            <a
+              href={`${REL8_URL}/#flistr`}
+              className="group flex flex-col gap-5 rounded-[2rem] border border-[#2E2E35] bg-[#0E0E12] p-8 sm:flex-row sm:items-center sm:p-10"
+            >
+              <Image src="/flistr-logo.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl opacity-70 grayscale" />
+              <div className="flex-1">
+                <p className="text-xl font-semibold text-[#E1E1E3]">Flistr closed on December 19, 2026.</p>
+                <p className="mt-1 leading-relaxed text-[#93939E]">
+                  rel8 replaces it. Thank you to everyone who was part of Flistr.
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-2 font-semibold text-[#E1E1E3] transition group-hover:gap-3">
+                What this means <ArrowRight className="h-4 w-4 text-r8-coral" />
+              </span>
             </a>
           </div>
         </div>
@@ -370,7 +397,7 @@ export default function Home() {
               </p>
             </div>
             {[
-              { t: "Products", l: [["l8r", L8R_URL], ["Flistr", FLISTR_URL]] },
+              { t: "Products", l: [["l8r", L8R_URL], ["rel8", REL8_URL]] },
               { t: "Company", l: [["Principles", "#principles"], ["Team", "#team"], ["Contact", "#contact"]] },
               { t: "Legal", l: [["Privacy", "/privacy"], ["Terms", "/terms"], ["Support", "/support"]] },
             ].map((c) => (

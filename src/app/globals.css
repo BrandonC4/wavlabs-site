@@ -44,6 +44,20 @@
   --color-l8r-ember-hover: #B82836;
   --color-l8r-brass: #D8A88E;
 
+  /* rel8 — navy, coral, champagne (matches the app's R8Colors) */
+  --color-r8-bg: #080E14;
+  --color-r8-deep: #05090D;
+  --color-r8-card: #131E28;
+  --color-r8-raised: #24323F;
+  --color-r8-line: #1F2C38;
+  --color-r8-ink: #F3E6DC;
+  --color-r8-champagne: #D8B49F;
+  --color-r8-soft: #A3948E;
+  --color-r8-dim: #958B87;
+  --color-r8-coral: #FF8276;
+  --color-r8-coral-light: #FFB0A2;
+  --color-r8-coral-pressed: #F0736A;
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-serif: var(--font-display-serif), ui-serif, Georgia, serif;
@@ -52,6 +66,22 @@
 /* Pages under the l8r brand reuse the base tokens (bg-sand, text-ink,
    text-ocean-bright, ...) — this scope re-points them at the lantern
    palette so the legal and support pages match the product site. */
+/* rel8 info pages: re-point the base tokens at the rel8 palette. */
+.theme-rel8 {
+  --color-sand: #080E14;
+  --color-foam: #05090D;
+  --color-surface: #131E28;
+  --color-surface-raised: #24323F;
+  --color-ink: #F3E6DC;
+  --color-ink-soft: #A3948E;
+  --color-ink-dim: #958B87;
+  --color-ocean: #FF8276;
+  --color-ocean-bright: #FFB0A2;
+  --color-border: #1F2C38;
+  background: #080E14;
+  color: #F3E6DC;
+}
+
 .theme-l8r {
   --color-sand: #170910;
   --color-foam: #100508;
