@@ -2,11 +2,12 @@
 
 > **DRAFT — not legal advice. Must be reviewed by a lawyer before publishing.**
 
-Effective: [EFFECTIVE DATE]
+Effective: December 19, 2026
 
-rel8 is operated by [LEGAL ENTITY] ("we", "us"), [ADDRESS]. This policy
-explains what we collect when you use the rel8 app, why, who we share it
-with, and the choices you have. Questions: [PRIVACY EMAIL].
+rel8 is operated by [LEGAL ENTITY] ("we", "us"). This policy explains
+what we collect when you use the rel8 app and website, why, who we share
+it with, and the choices you have. Questions: [PRIVACY EMAIL].
+<!-- LEGAL REVIEW: add the registered business name and postal address once the entity is confirmed (GDPR Art. 13 and some US state laws expect a postal address). -->
 
 rel8 is for adults only. We do not knowingly collect data from anyone
 under 18, and we close accounts we learn belong to someone under 18.
@@ -16,6 +17,8 @@ under 18, and we close accounts we learn belong to someone under 18.
 **Account details.** Your email address, and if you sign in with Apple or
 Google, the account identifier and email they give us. We ask Apple and
 Google only for your identity and email, never your birthday or contacts.
+If you sign in with Apple, we also keep a token Apple gives us so that we
+can tell Apple to disconnect rel8 when you delete your account.
 
 **Your date of birth.** To confirm you are 18 or older. Others see your
 age, not your birthday.
@@ -120,7 +123,8 @@ behavioural advertising, and rel8 shows no ads.
   a new message without showing names or text. You can change this in
   Settings → Notifications.
 - **Our service providers**, who process data only on our instructions:
-  - Supabase — database, authentication and file storage
+  - Supabase — database, authentication and file storage, hosted in the
+    United States (AWS, Ohio)
   - Ably — real-time message delivery
   - Google Firebase Cloud Messaging and Apple Push Notification service —
     notifications
@@ -131,18 +135,23 @@ behavioural advertising, and rel8 shows no ads.
     explicit nudity, graphic violence, hate and self-harm. They receive the
     image only, not your name or account details
   - Apple and Google — sign-in, if you choose them
-  - [ADD: email delivery provider, error reporting, hosting region]
+  - Resend — sends account emails such as sign-up confirmation and
+    password reset
+  - Crash reports and usage analytics are handled on our own servers, not
+    by a third party
 - **Authorities**, when the law requires it or to protect someone from
   serious harm. Our law-enforcement request policy is at [URL].
 
-Some providers process data outside your country. Where required, we use
-appropriate safeguards such as standard contractual clauses.
+rel8 is run from the United States, so your data is processed there and
+some providers may process it in other countries. Where the law requires
+it, we use appropriate safeguards such as standard contractual clauses.
 
 ## How long we keep it
 
 - **Your account:** until you delete it. Deleting your account in the app
   (Profile → Account → Delete account) permanently removes your profile,
-  photos, messages, albums and devices.
+  photos, messages, albums and devices, disconnects Sign in with Apple if
+  you used it, and deletes your record at our billing provider.
 - **Unanswered or declined message requests:** deleted after 30 days.
 - **Your stored location:** deleted if not refreshed for 30 days.
 - **Notification tokens:** deleted after 270 days unused.
@@ -150,12 +159,20 @@ appropriate safeguards such as standard contractual clauses.
 - **Together answers:** for as long as the conversation exists.
 - **View-once and timed photos:** deleted shortly after viewing or expiry.
 - **Verification selfies:** deleted when the review is done.
-- **Safety records** (reports, moderation decisions, audit log): kept for
-  [RETENTION PERIOD] after an account closes, to prevent banned members
-  returning and to meet legal duties. The moderator audit log is deleted
-  automatically after two years.
-- **Backups:** may retain deleted data for up to [BACKUP PERIOD] before it
+- **Reports:** reports made about you are deleted with your account.
+  Reports you made about others are kept after you leave, without your
+  name, so we can finish acting on them.
+- **Moderation decisions and the moderator audit log:** kept for two
+  years, then deleted automatically. When an account is deleted, its
+  moderation decisions are no longer linked to it.
+- **Child-safety reports:** material reported to NCMEC and the related
+  account information are preserved for one year, or longer if the
+  authorities ask us to, then deleted.
+- **Backups:** our database provider keeps daily backups for up to 7
+  days, so deleted data may remain in a backup for up to a week before it
   is overwritten.
+<!-- LEGAL REVIEW: 7 days matches Supabase Pro's daily backups without
+point-in-time recovery. Update if PITR or a longer plan is enabled. -->
 
 ## Your choices and rights
 
@@ -172,7 +189,10 @@ California law), you may also have the right to access, correct, export,
 delete or restrict use of your data, object to processing, and complain
 to your data-protection authority. Email [PRIVACY EMAIL] to make a
 request; we will verify it is you and reply within the time the law
-requires. [EU/UK REPRESENTATIVE, if applicable.]
+requires. You can also use an authorised agent where the law allows, and
+we will not treat you differently for exercising these rights.
+<!-- LEGAL REVIEW: decide whether an EU/UK Article 27 representative is
+needed if rel8 launches in the EU or UK. -->
 
 ## Security
 
@@ -190,4 +210,4 @@ significant changes take effect.
 
 ## Contact
 
-[LEGAL ENTITY], [ADDRESS] — [PRIVACY EMAIL]
+[LEGAL ENTITY] — [PRIVACY EMAIL]

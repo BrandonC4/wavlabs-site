@@ -2,10 +2,11 @@
 
 > **DRAFT — not legal advice. Must be reviewed by a lawyer before publishing.**
 
-Effective: [EFFECTIVE DATE]
+Effective: December 19, 2026
 
-These terms are an agreement between you and [LEGAL ENTITY] ("we", "us"),
-[ADDRESS], for your use of the rel8 app. By creating an account you agree
+These terms are an agreement between you and [LEGAL ENTITY] ("we", "us")
+for your use of the rel8 app.
+<!-- LEGAL REVIEW: add the registered business name and postal address once the entity is confirmed . --> By creating an account you agree
 to them, to our Privacy Policy and to our Community Guidelines.
 
 ## 1. Who can use rel8
@@ -80,7 +81,7 @@ We may change or discontinue features.
 To the extent the law allows, we are not liable for indirect, incidental
 or consequential losses, or for the conduct of any member on or off rel8.
 Our total liability to you is limited to the greater of the amount you
-paid us in the 12 months before the claim or [AMOUNT]. Nothing in these
+paid us in the 12 months before the claim or US$100. Nothing in these
 terms limits liability that cannot be limited by law, or your rights as a
 consumer.
 
@@ -92,9 +93,18 @@ Sections 2 (as to retained content), 7, 9 and 10 survive.
 
 ## 9. Disputes
 
-These terms are governed by [GOVERNING LAW]. Disputes go to the courts of
-[VENUE], unless the law where you live gives you the right to bring them
-locally. [Lawyer: decide on arbitration/class-action waiver for US users.]
+Before bringing a claim, please email [CONTACT EMAIL] so we can try to
+resolve it informally; most problems can be fixed this way. If we can't
+resolve it within 30 days, either of us may bring a claim.
+
+These terms are governed by the laws of the State of California, without
+regard to its conflict-of-law rules. Disputes go to the state or federal
+courts in California, unless the law where you live gives you the right
+to bring them locally. Either of us may instead bring an individual claim
+in small claims court where it qualifies.
+<!-- LEGAL REVIEW: California follows the earlier Wavlabs (Flistr) terms;
+change it to the state where the business is registered. Decide whether to
+add binding arbitration and a class-action waiver for US users. -->
 
 ## 10. Changes and contact
 
@@ -104,4 +114,4 @@ changes take effect, and continuing to use rel8 means you accept them.
 Apple is not a party to these terms and has no obligation to support the
 app; the App Store's standard licence terms also apply to iOS users.
 
-[LEGAL ENTITY], [ADDRESS] — [CONTACT EMAIL]
+[LEGAL ENTITY] — [CONTACT EMAIL]

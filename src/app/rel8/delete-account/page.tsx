@@ -37,9 +37,9 @@ export default function Page() {
 
       <h2 className={h2}>What we keep, and for how long</h2>
       <p>
-        Some safety records, such as reports and moderation decisions, are kept for a limited time after an
-        account closes, to stop banned members returning and to meet legal duties. Backups are overwritten on a
-        rolling schedule. The <a className={link} href="/privacy">Privacy Policy</a> gives the periods.
+        Reports you made about others are kept without your name so we can finish acting on them, and
+        moderation decisions are kept for two years without being linked to you. Daily backups are overwritten
+        within 7 days. The <a className={link} href="/privacy">Privacy Policy</a> gives the periods.
       </p>
 
       <h2 className={h2}>Subscriptions</h2>
