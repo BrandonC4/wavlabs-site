@@ -69,6 +69,27 @@ Store or Google Play. The price is shown before you buy.
 - We may change rel8+ features or price; price changes follow the app
   store's notice rules.
 
+### Invite rewards
+
+You can invite friends with your personal invite code. When someone new to
+rel8 enters your code within 14 days of creating their account and finishes
+their profile (including a photo), you each get 7 days of rel8+ free.
+
+- You earn a reward for up to 10 friends. Rewards add up and don't renew,
+  charge you, or turn into a paid subscription.
+- Rewards have no cash value and can't be transferred or exchanged.
+- Each person can use one friend's code, once. Codes are for real friends:
+  creating accounts, buying or selling codes, or posting them in spam to
+  collect rewards breaks these Terms, and we may remove rewards or accounts
+  that abuse the program.
+- We never tell you who joined with your code, only how many.
+- We may change or end invite rewards at any time; rewards already granted
+  stay until they run out.
+
+<!-- LEGAL REVIEW: invite rewards added 2026-12-19. Check promotion/sweepstakes
+     rules don't apply (no purchase, no chance, fixed reward) and the
+     "no cash value" wording for your jurisdiction. -->
+
 ## 6. The service
 
 rel8 is provided "as is". We work to keep it available and safe but
