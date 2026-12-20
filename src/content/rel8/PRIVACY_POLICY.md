@@ -88,6 +88,13 @@ copied to other devices or backups.
 you, moderation decisions, and an audit log of actions our moderators
 take.
 
+**When moderators read messages.** Our moderators can open a
+conversation when they need to: to investigate a report, a safety
+concern, or a valid legal request. They must give a reason first, and
+every time a conversation is opened it is recorded in the audit log with
+that reason and who opened it. View-once photos and photos with a timer
+are never shown to moderators.
+
 We do **not** collect your contacts, precise location, advertising
 identifiers, or browsing activity outside rel8, and we do not track you
 across other companies' apps or websites.
@@ -97,7 +104,8 @@ across other companies' apps or websites.
 - **To run rel8:** your profile, discovery of people near you, messaging,
   albums, notifications and rel8+.
 - **To keep members safe:** age checks, verification, automated
-  screening of profile photos, moderation of photos and reports, blocking, rate limits and abuse prevention.
+  screening of profile photos, moderation of photos, reports and, when
+  needed, conversations, blocking, rate limits and abuse prevention.
 - **To meet legal duties:** including responding to valid legal requests
   and reporting child sexual abuse material to the authorities. If an
   upload matches known CSAM, we remove it, close the account, report it to
